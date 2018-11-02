@@ -1,0 +1,1 @@
+Tutaj opiszmy formaty danych
